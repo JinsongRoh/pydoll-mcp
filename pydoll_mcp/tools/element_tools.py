@@ -116,16 +116,7 @@ ELEMENT_TOOLS = [
                     "description": "Wait for element to be visible"
                 }
             },
-            "required": ["browser_id"],
-            "anyOf": [
-                {"required": ["id"]},
-                {"required": ["class_name"]},
-                {"required": ["tag_name"]},
-                {"required": ["text"]},
-                {"required": ["name"]},
-                {"required": ["css_selector"]},
-                {"required": ["xpath"]}
-            ]
+            "required": ["browser_id"]
         }
     ),
     
