@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 
 SCRIPT_TOOLS = [
     Tool(
-        name="execute_javascript",
+        name="mcp__execute_javascript",
         description="Execute JavaScript code in the browser context",
         inputSchema={
             "type": "object",
@@ -69,7 +69,7 @@ SCRIPT_TOOLS = [
     ),
     
     Tool(
-        name="execute_automation_script",
+        name="mcp__execute_automation_script",
         description="Execute predefined automation scripts",
         inputSchema={
             "type": "object",
@@ -106,7 +106,7 @@ SCRIPT_TOOLS = [
     ),
     
     Tool(
-        name="inject_script_library",
+        name="mcp__inject_script_library",
         description="Inject JavaScript libraries into the page",
         inputSchema={
             "type": "object",
@@ -305,7 +305,7 @@ async def handle_inject_script_library(arguments: Dict[str, Any]) -> Sequence[Te
 
 # Script Tool Handlers Dictionary
 SCRIPT_TOOL_HANDLERS = {
-    "execute_javascript": handle_execute_javascript,
-    "execute_automation_script": handle_execute_automation_script,
-    "inject_script_library": handle_inject_script_library,
+    "mcp__execute_javascript": handle_execute_javascript,
+    "mcp__execute_automation_script": handle_execute_automation_script,
+    "mcp__inject_script_library": handle_inject_script_library,
 }

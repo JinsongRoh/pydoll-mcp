@@ -22,7 +22,7 @@ logger = logging.getLogger(__name__)
 
 NAVIGATION_TOOLS = [
     Tool(
-        name="navigate_to",
+        name="mcp__navigate_to",
         description="Navigate to a specific URL in a browser tab",
         inputSchema={
             "type": "object",
@@ -61,7 +61,7 @@ NAVIGATION_TOOLS = [
     ),
     
     Tool(
-        name="refresh_page",
+        name="mcp__refresh_page",
         description="Refresh the current page in a browser tab",
         inputSchema={
             "type": "object",
@@ -90,7 +90,7 @@ NAVIGATION_TOOLS = [
     ),
     
     Tool(
-        name="go_back",
+        name="mcp__go_back",
         description="Navigate back in browser history",
         inputSchema={
             "type": "object",
@@ -116,7 +116,7 @@ NAVIGATION_TOOLS = [
     ),
     
     Tool(
-        name="get_current_url",
+        name="mcp__get_current_url",
         description="Get the current URL of a browser tab",
         inputSchema={
             "type": "object",
@@ -135,7 +135,7 @@ NAVIGATION_TOOLS = [
     ),
     
     Tool(
-        name="get_page_title",
+        name="mcp__get_page_title",
         description="Get the title of the current page",
         inputSchema={
             "type": "object",
@@ -154,7 +154,7 @@ NAVIGATION_TOOLS = [
     ),
     
     Tool(
-        name="get_page_source",
+        name="mcp__get_page_source",
         description="Get the HTML source code of the current page",
         inputSchema={
             "type": "object",
@@ -178,7 +178,7 @@ NAVIGATION_TOOLS = [
     ),
     
     Tool(
-        name="fetch_domain_commands",
+        name="mcp__fetch_domain_commands",
         description="Fetch all possible commands available for the current domain from Chrome DevTools Protocol",
         inputSchema={
             "type": "object",
@@ -662,11 +662,11 @@ async def handle_fetch_domain_commands(arguments: Dict[str, Any]) -> Sequence[Te
 
 # Navigation Tool Handlers Dictionary
 NAVIGATION_TOOL_HANDLERS = {
-    "navigate_to": handle_navigate_to,
-    "refresh_page": handle_refresh_page,
-    "go_back": handle_go_back,
-    "get_current_url": handle_get_current_url,
-    "get_page_title": handle_get_page_title,
-    "get_page_source": handle_get_page_source,
-    "fetch_domain_commands": handle_fetch_domain_commands,
+    "mcp__navigate_to": handle_navigate_to,
+    "mcp__refresh_page": handle_refresh_page,
+    "mcp__go_back": handle_go_back,
+    "mcp__get_current_url": handle_get_current_url,
+    "mcp__get_page_title": handle_get_page_title,
+    "mcp__get_page_source": handle_get_page_source,
+    "mcp__fetch_domain_commands": handle_fetch_domain_commands,
 }

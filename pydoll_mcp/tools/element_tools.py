@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 ELEMENT_TOOLS = [
     Tool(
-        name="find_element",
+        name="mcp__find_element",
         description="Find a web element using natural attributes or traditional selectors",
         inputSchema={
             "type": "object",
@@ -121,7 +121,7 @@ ELEMENT_TOOLS = [
     ),
     
     Tool(
-        name="click_element",
+        name="mcp__click_element",
         description="Click on a web element with human-like behavior",
         inputSchema={
             "type": "object",
@@ -173,7 +173,7 @@ ELEMENT_TOOLS = [
     ),
     
     Tool(
-        name="type_text",
+        name="mcp__type_text",
         description="Type text into an input element with realistic human typing",
         inputSchema={
             "type": "object",
@@ -216,7 +216,7 @@ ELEMENT_TOOLS = [
     ),
     
     Tool(
-        name="get_parent_element",
+        name="mcp__get_parent_element",
         description="Get the parent element of a specific element with its attributes",
         inputSchema={
             "type": "object",
@@ -590,8 +590,8 @@ async def handle_get_parent_element(arguments: Dict[str, Any]) -> Sequence[TextC
 
 # Element Tool Handlers Dictionary
 ELEMENT_TOOL_HANDLERS = {
-    "find_element": handle_find_element,
-    "click_element": handle_click_element,
-    "type_text": handle_type_text,
-    "get_parent_element": handle_get_parent_element,
+    "mcp__find_element": handle_find_element,
+    "mcp__click_element": handle_click_element,
+    "mcp__type_text": handle_type_text,
+    "mcp__get_parent_element": handle_get_parent_element,
 }

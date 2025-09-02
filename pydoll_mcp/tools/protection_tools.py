@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 PROTECTION_TOOLS = [
     Tool(
-        name="enable_stealth_mode",
+        name="mcp__enable_stealth_mode",
         description="Enable advanced stealth mode to avoid bot detection",
         inputSchema={
             "type": "object",
@@ -44,7 +44,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="bypass_cloudflare",
+        name="mcp__bypass_cloudflare",
         description="Attempt to bypass Cloudflare Turnstile protection",
         inputSchema={
             "type": "object",
@@ -67,7 +67,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="bypass_recaptcha",
+        name="mcp__bypass_recaptcha",
         description="Attempt to bypass reCAPTCHA v3 protection",
         inputSchema={
             "type": "object",
@@ -90,7 +90,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="simulate_human_behavior",
+        name="mcp__simulate_human_behavior",
         description="Simulate realistic human interaction patterns",
         inputSchema={
             "type": "object",
@@ -116,7 +116,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="randomize_fingerprint",
+        name="mcp__randomize_fingerprint",
         description="Randomize browser fingerprint to avoid tracking",
         inputSchema={
             "type": "object",
@@ -138,7 +138,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="set_user_agent",
+        name="mcp__set_user_agent",
         description="Set a custom or random user agent string",
         inputSchema={
             "type": "object",
@@ -161,7 +161,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="handle_bot_detection",
+        name="mcp__handle_bot_detection",
         description="Handle generic bot detection challenges",
         inputSchema={
             "type": "object",
@@ -184,7 +184,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="evade_detection",
+        name="mcp__evade_detection",
         description="Apply comprehensive evasion techniques",
         inputSchema={
             "type": "object",
@@ -206,7 +206,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="rotate_proxy",
+        name="mcp__rotate_proxy",
         description="Rotate to a new proxy server",
         inputSchema={
             "type": "object",
@@ -229,7 +229,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="check_protection_status",
+        name="mcp__check_protection_status",
         description="Check current protection and detection status",
         inputSchema={
             "type": "object",
@@ -247,7 +247,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="spoof_headers",
+        name="mcp__spoof_headers",
         description="Spoof HTTP headers to appear more legitimate",
         inputSchema={
             "type": "object",
@@ -266,7 +266,7 @@ PROTECTION_TOOLS = [
         }
     ),
     Tool(
-        name="randomize_timing",
+        name="mcp__randomize_timing",
         description="Add random delays and timing variations",
         inputSchema={
             "type": "object",
@@ -648,18 +648,18 @@ async def handle_randomize_timing(arguments: Dict[str, Any]) -> Sequence[TextCon
 
 # Tool Handlers Registry
 PROTECTION_TOOL_HANDLERS = {
-    "enable_stealth_mode": handle_enable_stealth_mode,
-    "bypass_cloudflare": handle_bypass_cloudflare,
-    "bypass_recaptcha": handle_bypass_recaptcha,
-    "simulate_human_behavior": handle_simulate_human_behavior,
-    "randomize_fingerprint": handle_randomize_fingerprint,
-    "set_user_agent": handle_set_user_agent,
-    "handle_bot_detection": handle_bot_detection,
-    "evade_detection": handle_evade_detection,
-    "rotate_proxy": handle_rotate_proxy,
-    "check_protection_status": handle_check_protection_status,
-    "spoof_headers": handle_spoof_headers,
-    "randomize_timing": handle_randomize_timing
+    "mcp__enable_stealth_mode": handle_enable_stealth_mode,
+    "mcp__bypass_cloudflare": handle_bypass_cloudflare,
+    "mcp__bypass_recaptcha": handle_bypass_recaptcha,
+    "mcp__simulate_human_behavior": handle_simulate_human_behavior,
+    "mcp__randomize_fingerprint": handle_randomize_fingerprint,
+    "mcp__set_user_agent": handle_set_user_agent,
+    "mcp__handle_bot_detection": handle_bot_detection,
+    "mcp__evade_detection": handle_evade_detection,
+    "mcp__rotate_proxy": handle_rotate_proxy,
+    "mcp__check_protection_status": handle_check_protection_status,
+    "mcp__spoof_headers": handle_spoof_headers,
+    "mcp__randomize_timing": handle_randomize_timing
 }
 
 # For backward compatibility

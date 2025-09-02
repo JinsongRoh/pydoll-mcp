@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 SCREENSHOT_TOOLS = [
     Tool(
-        name="take_screenshot",
+        name="mcp__take_screenshot",
         description="Take a screenshot of the current page or viewport",
         inputSchema={
             "type": "object",
@@ -94,7 +94,7 @@ SCREENSHOT_TOOLS = [
     ),
     
     Tool(
-        name="take_element_screenshot",
+        name="mcp__take_element_screenshot",
         description="Take a screenshot of a specific element",
         inputSchema={
             "type": "object",
@@ -155,7 +155,7 @@ SCREENSHOT_TOOLS = [
     ),
     
     Tool(
-        name="generate_pdf",
+        name="mcp__generate_pdf",
         description="Generate a PDF of the current page",
         inputSchema={
             "type": "object",
@@ -376,7 +376,7 @@ async def handle_generate_pdf(arguments: Dict[str, Any]) -> Sequence[TextContent
 
 # Screenshot Tool Handlers Dictionary
 SCREENSHOT_TOOL_HANDLERS = {
-    "take_screenshot": handle_take_screenshot,
-    "take_element_screenshot": handle_take_element_screenshot,
-    "generate_pdf": handle_generate_pdf,
+    "mcp__take_screenshot": handle_take_screenshot,
+    "mcp__take_element_screenshot": handle_take_element_screenshot,
+    "mcp__generate_pdf": handle_generate_pdf,
 }

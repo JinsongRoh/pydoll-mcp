@@ -22,7 +22,7 @@ logger = logging.getLogger(__name__)
 
 SEARCH_AUTOMATION_TOOLS = [
     Tool(
-        name="intelligent_search",
+        name="mcp__intelligent_search",
         description="Intelligently perform search on any website with automatic element detection",
         inputSchema={
             "type": "object",
@@ -114,23 +114,23 @@ async def handle_intelligent_search(arguments: Dict[str, Any]) -> Sequence[TextC
             switch (detectedSiteType) {{
                 case 'google':
                     searchSelectors = [
-                        'textarea[name="q"]',
-                        'input[name="q"]',
-                        '[role="combobox"][name="q"]',
+                        'textarea[name="mcp__q"]',
+                        'input[name="mcp__q"]',
+                        '[role="combobox"][name="mcp__q"]',
                         'textarea[title*="검색" i]',
                         'textarea[title*="Search" i]'
                     ];
                     break;
                 case 'bing':
                     searchSelectors = [
-                        'input[name="q"]',
+                        'input[name="mcp__q"]',
                         '#sb_form_q',
                         '.b_searchbox'
                     ];
                     break;
                 case 'duckduckgo':
                     searchSelectors = [
-                        'input[name="q"]',
+                        'input[name="mcp__q"]',
                         '#search_form_input',
                         '.search__input'
                     ];
@@ -138,10 +138,10 @@ async def handle_intelligent_search(arguments: Dict[str, Any]) -> Sequence[TextC
                 default:
                     searchSelectors = [
                         'input[type="search"]',
-                        'input[name="q"]',
-                        'input[name="query"]',
-                        'input[name="search"]',
-                        'textarea[name="q"]',
+                        'input[name="mcp__q"]',
+                        'input[name="mcp__query"]',
+                        'input[name="mcp__search"]',
+                        'textarea[name="mcp__q"]',
                         '[role="searchbox"]',
                         '[role="combobox"]',
                         'input[placeholder*="search" i]',
@@ -395,5 +395,5 @@ async def handle_intelligent_search(arguments: Dict[str, Any]) -> Sequence[TextC
 
 # Search Automation Tool Handlers Dictionary
 SEARCH_AUTOMATION_TOOL_HANDLERS = {
-    "intelligent_search": handle_intelligent_search,
+    "mcp__intelligent_search": handle_intelligent_search,
 }

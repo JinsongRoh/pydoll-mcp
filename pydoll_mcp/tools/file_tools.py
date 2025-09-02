@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 FILE_TOOLS = [
     Tool(
-        name="upload_file",
+        name="mcp__upload_file",
         description="Upload a file to a web form",
         inputSchema={
             "type": "object",
@@ -56,7 +56,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="download_file",
+        name="mcp__download_file",
         description="Download a file from a URL or trigger a download",
         inputSchema={
             "type": "object",
@@ -83,7 +83,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="manage_downloads",
+        name="mcp__manage_downloads",
         description="Manage browser downloads (list, pause, resume, cancel)",
         inputSchema={
             "type": "object",
@@ -106,7 +106,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="extract_data",
+        name="mcp__extract_data",
         description="Extract structured data from the current page",
         inputSchema={
             "type": "object",
@@ -134,7 +134,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="export_to_csv",
+        name="mcp__export_to_csv",
         description="Export extracted data to CSV format",
         inputSchema={
             "type": "object",
@@ -157,7 +157,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="export_to_json",
+        name="mcp__export_to_json",
         description="Export extracted data to JSON format",
         inputSchema={
             "type": "object",
@@ -180,7 +180,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="save_session",
+        name="mcp__save_session",
         description="Save browser session state for later restoration",
         inputSchema={
             "type": "object",
@@ -208,7 +208,7 @@ FILE_TOOLS = [
         }
     ),
     Tool(
-        name="load_session",
+        name="mcp__load_session",
         description="Load a previously saved browser session",
         inputSchema={
             "type": "object",
@@ -520,12 +520,12 @@ async def handle_load_session(arguments: Dict[str, Any]) -> Sequence[TextContent
 
 # Tool Handlers Registry
 FILE_TOOL_HANDLERS = {
-    "upload_file": handle_upload_file,
-    "download_file": handle_download_file,
-    "manage_downloads": handle_manage_downloads,
-    "extract_data": handle_extract_data,
-    "export_to_csv": handle_export_to_csv,
-    "export_to_json": handle_export_to_json,
-    "save_session": handle_save_session,
-    "load_session": handle_load_session
+    "mcp__upload_file": handle_upload_file,
+    "mcp__download_file": handle_download_file,
+    "mcp__manage_downloads": handle_manage_downloads,
+    "mcp__extract_data": handle_extract_data,
+    "mcp__export_to_csv": handle_export_to_csv,
+    "mcp__export_to_json": handle_export_to_json,
+    "mcp__save_session": handle_save_session,
+    "mcp__load_session": handle_load_session
 }
