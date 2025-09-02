@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 
 NETWORK_TOOLS = [
     Tool(
-        name="intercept_network_requests",
+        name="mcp__intercept_network_requests",
         description="Intercept and modify network requests and responses",
         inputSchema={
             "type": "object",
@@ -57,7 +57,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="get_network_logs",
+        name="mcp__get_network_logs",
         description="Retrieve detailed network activity logs",
         inputSchema={
             "type": "object",
@@ -89,7 +89,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="block_requests",
+        name="mcp__block_requests",
         description="Block specific network requests",
         inputSchema={
             "type": "object",
@@ -116,7 +116,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="modify_request_headers",
+        name="mcp__modify_request_headers",
         description="Modify HTTP request headers",
         inputSchema={
             "type": "object",
@@ -140,7 +140,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="extract_api_responses",
+        name="mcp__extract_api_responses",
         description="Extract and save API responses",
         inputSchema={
             "type": "object",
@@ -164,7 +164,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="monitor_websockets",
+        name="mcp__monitor_websockets",
         description="Monitor WebSocket connections and messages",
         inputSchema={
             "type": "object",
@@ -187,7 +187,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="analyze_performance",
+        name="mcp__analyze_performance",
         description="Analyze page performance metrics and provide optimization suggestions",
         inputSchema={
             "type": "object",
@@ -219,7 +219,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="throttle_network",
+        name="mcp__throttle_network",
         description="Simulate different network conditions",
         inputSchema={
             "type": "object",
@@ -246,7 +246,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="clear_cache",
+        name="mcp__clear_cache",
         description="Clear browser cache and storage",
         inputSchema={
             "type": "object",
@@ -269,7 +269,7 @@ NETWORK_TOOLS = [
         }
     ),
     Tool(
-        name="save_har",
+        name="mcp__save_har",
         description="Save HTTP Archive (HAR) file of network activity",
         inputSchema={
             "type": "object",
@@ -650,14 +650,14 @@ async def handle_save_har(arguments: Dict[str, Any]) -> Sequence[TextContent]:
 
 # Tool Handlers Registry
 NETWORK_TOOL_HANDLERS = {
-    "intercept_network_requests": handle_intercept_network_requests,
-    "get_network_logs": handle_get_network_logs,
-    "block_requests": handle_block_requests,
-    "modify_request_headers": handle_modify_request_headers,
-    "extract_api_responses": handle_extract_api_responses,
-    "monitor_websockets": handle_monitor_websockets,
-    "analyze_performance": handle_analyze_performance,
-    "throttle_network": handle_throttle_network,
-    "clear_cache": handle_clear_cache,
-    "save_har": handle_save_har
+    "mcp__intercept_network_requests": handle_intercept_network_requests,
+    "mcp__get_network_logs": handle_get_network_logs,
+    "mcp__block_requests": handle_block_requests,
+    "mcp__modify_request_headers": handle_modify_request_headers,
+    "mcp__extract_api_responses": handle_extract_api_responses,
+    "mcp__monitor_websockets": handle_monitor_websockets,
+    "mcp__analyze_performance": handle_analyze_performance,
+    "mcp__throttle_network": handle_throttle_network,
+    "mcp__clear_cache": handle_clear_cache,
+    "mcp__save_har": handle_save_har
 }

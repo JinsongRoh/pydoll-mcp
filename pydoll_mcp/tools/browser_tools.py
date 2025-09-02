@@ -22,7 +22,7 @@ logger = logging.getLogger(__name__)
 
 BROWSER_TOOLS = [
     Tool(
-        name="start_browser",
+        name="mcp__start_browser",
         description="Start a new browser instance with specified configuration",
         inputSchema={
             "type": "object",
@@ -93,7 +93,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="stop_browser",
+        name="mcp__stop_browser",
         description="Stop a browser instance and clean up resources",
         inputSchema={
             "type": "object", 
@@ -113,7 +113,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="list_browsers",
+        name="mcp__list_browsers",
         description="List all active browser instances with their status",
         inputSchema={
             "type": "object",
@@ -129,7 +129,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="get_browser_status",
+        name="mcp__get_browser_status",
         description="Get detailed status information for a specific browser",
         inputSchema={
             "type": "object",
@@ -144,7 +144,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="new_tab",
+        name="mcp__new_tab",
         description="Create a new tab in a browser instance",
         inputSchema={
             "type": "object",
@@ -168,7 +168,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="close_tab",
+        name="mcp__close_tab",
         description="Close a specific tab in a browser",
         inputSchema={
             "type": "object",
@@ -187,7 +187,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="list_tabs",
+        name="mcp__list_tabs",
         description="List all tabs in a browser instance",
         inputSchema={
             "type": "object",
@@ -207,7 +207,7 @@ BROWSER_TOOLS = [
     ),
     
     Tool(
-        name="set_active_tab",
+        name="mcp__set_active_tab",
         description="Switch to a specific tab in a browser",
         inputSchema={
             "type": "object",
@@ -635,12 +635,12 @@ async def handle_set_active_tab(arguments: Dict[str, Any]) -> Sequence[TextConte
 
 # Browser Tool Handlers Dictionary
 BROWSER_TOOL_HANDLERS = {
-    "start_browser": handle_start_browser,
-    "stop_browser": handle_stop_browser,
-    "list_browsers": handle_list_browsers,
-    "get_browser_status": handle_get_browser_status,
-    "new_tab": handle_new_tab,
-    "close_tab": handle_close_tab,
-    "list_tabs": handle_list_tabs,
-    "set_active_tab": handle_set_active_tab,
+    "mcp__start_browser": handle_start_browser,
+    "mcp__stop_browser": handle_stop_browser,
+    "mcp__list_browsers": handle_list_browsers,
+    "mcp__get_browser_status": handle_get_browser_status,
+    "mcp__new_tab": handle_new_tab,
+    "mcp__close_tab": handle_close_tab,
+    "mcp__list_tabs": handle_list_tabs,
+    "mcp__set_active_tab": handle_set_active_tab,
 }
