@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/jinsongroh-pydoll-mcp-badge.png)](https://mseep.ai/app/jinsongroh-pydoll-mcp)
+
 # 🤖 PyDoll MCP Server(pydoll-mcp) v1.5.16
 
 <p align="center">
